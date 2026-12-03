@@ -1,76 +1,92 @@
 {
   "date": "December 03, 2026",
   "date_short": "2026-12-03",
-  "total": 9,
+  "total": 11,
   "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-03.xlsx",
   "articles": [
     {
-      "title": "Commonwealth Fund Proposes Employer-Sponsored Insurance Reforms",
-      "summary": "A new Commonwealth Fund task force has issued recommendations aimed at reforming employer-sponsored health insurance to address rising costs and coverage gaps. For self-funded employers and PBMs, these proposed reforms signal potential shifts in plan design expectations and increased scrutiny on employer health spending.",
+      "title": "Commonwealth Fund Task Force Proposes Reforms for Employer-Sponsored Insurance",
+      "summary": "A newly formed Commonwealth Fund task force has released recommendations aimed at reshaping employer-sponsored insurance to address rising healthcare costs. This initiative directly impacts self-funded employers seeking strategies to manage escalating health plan expenditures and navigate evolving benefit designs.",
       "source_line": "Source: Fierce Healthcare; Thu, 03 Dec 2026 05:01:01 GMT",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0MtWU43dThHWHhSc2pXYmZaUURiZ2JUS0xsZjRXaGg5Ujdhb0Z1T1NhMWFWLU1LekVqLS1FWk93VUIyc0pKM3JFRkpMU1oyNjBBNXE4dDBFbmhnQ1NaRW1Ycm5qdklEVVpQemlpSXFhOUdnN0RoMUxFaVFoNUM4S1U5bXFsWlU3aWVEN29aci1RdURpOUo5ZXJyTG1nZkMxVWZnX2Vicm1ZVFBWeXBublgyMFZFMmY5MUtpWDE2OGd5SFdoQl9wOVlSaw?oc=5",
       "source_name": "Fierce Healthcare",
       "date": "Thu, 03 Dec 2026 05:01:01 GMT"
     },
     {
-      "title": "CVS Health CEO Anticipates Greater Market Agility Following Structural Split",
-      "summary": "CVS Health leadership anticipates that splitting the company will enhance operational agility and competitive positioning within the healthcare and PBM sectors. Major structural reorganizations of legacy PBM and retail health conglomerates directly impact market dynamics, pricing strategies, and vendor options available to self-funded employers. Plan sponsors must monitor how corporate breakups among major PBM competitors alter service delivery and market leverage.",
-      "source_line": "Source: Forbes; Wed, 02 Dec 2026 12:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSVdRYnhvdHhHM3dHMHpBLWdGYVp6S3VpV0tMTFNKcGtsUFhjRHg4dTFzU3VhR0xZaTZLZGZNSndCR0pqTURKSlRKWHNPcThWNTJiNkhEbjVwQUJQWDZaOVd6ZUF0T18zNndONlFVM1pzNVl6Rmhka3ZVTXA2d0V4VU5LWG9IVVBNcXVGeDh0Q0xsQmFVVV9IdGloTm1Tb19DSHVjVXVkRXBJNE9FQXhN?oc=5",
-      "source_name": "Forbes",
-      "date": "Wed, 02 Dec 2026 12:00:00 GMT"
+      "title": "Michigan House Subcommittee Releases Report on PBM Practices and Pharmacy Access",
+      "summary": "A Michigan House Oversight subcommittee has published a new report investigating pharmacy benefit manager practices and pharmacy access within the state. This state-level scrutiny reflects ongoing legislative momentum aimed at increasing PBM transparency and regulating pricing models that impact self-funded employer health plans. Self-funded plan sponsors should monitor these state policy shifts for potential compliance requirements and changes in drug benefit operations.",
+      "source_line": "Source: Michigan House Republicans; Thu, 03 Dec 2026 19:42:02 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSGxUcmFRQ0N4emgtUzdGVS12NHVtVkNTOEVnMWZIZVNKQWlnU2NkQ0hFWEhLcHNlQjFIUU9RMjFCeW1GUFVkVHVfTVdJQ0l3YWZPLTIzNm5yWXQ0MUdGZVByVUZ5LWRKZXhWbGpvdUpsSjZpc3dXelpzd0RqODQtOW5Pc2J2RkZEdUFReWVUTHlKb3I4Y1FicjZ0OUJpTkJYOWxSRi1PaUl2OF9LZGUyNjNrd3lkTVlpeWZybEtqaHQzemlxTENnMg?oc=5",
+      "source_name": "Michigan House Republicans",
+      "date": "Thu, 03 Dec 2026 19:42:02 GMT"
     },
     {
-      "title": "Governance Failures Trigger Collapse of Idaho Multi-Employer Health Fund",
-      "summary": "A multi-employer health fund in Idaho collapsed due to significant governance vulnerabilities, leaving employers and plan members exposed. This failure highlights the critical need for rigorous oversight and fiduciary stewardship in self-funded and multi-employer health plan arrangements. Self-funded employers must ensure strong administrative controls and transparency to protect their plans from similar financial vulnerabilities.",
-      "source_line": "Source: BenefitsPRO; Wed, 02 Dec 2026 22:39:40 GMT",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHhqdXIwaDJVTFhjV0RtQkIwUmptYnVBNWplYjUzXzgzeTRVQzVQY2E0U3BVUmZwMkktS2Uxb2ljSU9VQjJkWmQxS2tIV1RpN0dKQkhJQXRCRFNTZzM1UFBCZGZWQXBiS3VfcUVVZlFDYnBPUGZVV18wUGd5TV9vbGRUQVBtVUprSFVWZVNVWC11M013SXRkRTNobVlTZXNGenhHQzJ3?oc=5",
-      "source_name": "BenefitsPRO",
-      "date": "Wed, 02 Dec 2026 22:39:40 GMT"
-    },
-    {
-      "title": "Mark Cuban Targets PBMs and Compares Industry Practices to Fight Club",
-      "summary": "Billionaire entrepreneur Mark Cuban publicly criticized traditional pharmacy benefit managers, using high-profile media appearances to target opaque PBM pricing models and business practices. This high-visibility critique increases pressure on self-funded employers to demand greater transparency and consider alternative, pass-through pharmacy benefit solutions.",
+      "title": "Mark Cuban Slams PBM Industry Practices Amid Rising Scrutiny",
+      "summary": "Billionaire entrepreneur Mark Cuban publicly criticized pharmacy benefit managers, comparing their opaque operations to \"Fight Club.\" The high-profile critique underscores growing public and employer frustration with PBM pricing transparency and business models. This sentiment continues to drive self-funded employers toward alternative, transparent pharmacy benefit solutions.",
       "source_line": "Source: Dallas News; Wed, 02 Dec 2026 23:48:32 GMT",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjZoQkpmd1N1UHVVdkVUcnkxaFFsNFlMbVI4V1pHSHRDTDZOR1N6U29nYmlPOEpsQmtDVXg4Njd3cXBEWjUtaTFhenF5TTFwbndId0Y2b3ZIT0ZDVGU5YXYxYzlhbERfRGw5UjczTDh6NTFMR3ozQU5EeGRodUNNOXpXZHRoYVM5MVlhVE5UY0x4WEctMDNiM1pkN01vUDd5OWw3Z1hncw?oc=5",
       "source_name": "Dallas News",
       "date": "Wed, 02 Dec 2026 23:48:32 GMT"
     },
     {
-      "title": "SDNY Dismisses ERISA Prohibited Transaction Claims Against PBM Arrangement",
-      "summary": "A federal court in the Southern District of New York dismissed ERISA fiduciary duty and prohibited transaction claims brought against a pharmacy benefit manager arrangement. The decision provides a significant legal precedent for self-funded plan sponsors and PBMs regarding fiduciary liability in plan administration and drug pricing contracts.",
-      "source_line": "Source: Consumer Financial Services Law Monitor; Wed, 02 Dec 2026 17:30:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdVpqamktaVFvYmpTZEFNdTRvZ0t0NEpzN25xU0NlQnZGMWpBbUFXdXUwSU1UWlVuSEhEeUdhdkJSMUgwT3lieGRGNFllcTR5bHp4dnFRekNiSG9sdGR1T2ZwU1AxaV9ydzR3OWZOazlZbTAtOF9tRTRGRGo1Y3BXY1oxRzhLZjZBU08wX01PNUtqWXBsdGdSZzlkZ25VLUpXdTcwSHJvVW5VTXd1Wk1NV0lteFpLU2lhQ1U3TzNoSDY4SExQVW5QZmlFUmU?oc=5",
-      "source_name": "Consumer Financial Services Law Monitor",
-      "date": "Wed, 02 Dec 2026 17:30:24 GMT"
+      "title": "Fragmented Healthcare Cost Management Drives Up Employer Expenses",
+      "summary": "Self-funded employers are experiencing rising healthcare costs due to a fragmented approach to managing benefits across disparate point solutions and vendors. This lack of integration undermines holistic cost containment and highlights the value of unified pharmacy and medical benefit management strategies. For PBMs and employer advisors, it emphasizes the need for comprehensive solutions that rein in total plan spend.",
+      "source_line": "Source: The Business Journals; Thu, 03 Dec 2026 19:43:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3JJRk91bEpINWtnYlB2WjJnWVJObkxTb3dJT1k0SE1UQ1BIUW5fMzhWdUVBTW05SlN3bk9EMzFaU3JjSTRkcUtHaGZsa0RxTUh1eGxZZ1o2VEs0TkdtenRaa216MUlnLU82OUx0MlZfRWFjX0R3SjRHUGk0ZG5oZEpmM01zTUNUeWdRaVloa2ZaSEZGWldTa0EyR2ZSTS1URy1uRXdSQQ?oc=5",
+      "source_name": "The Business Journals",
+      "date": "Thu, 03 Dec 2026 19:43:00 GMT"
     },
     {
-      "title": "New PBM Disclosure Rules Expose Opaque Compensation Practices",
-      "summary": "Mercer analyzes new regulatory disclosure rules requiring greater transparency into PBM compensation structures and pricing practices. This shift impacts self-funded employers by giving them deeper visibility into hidden fees and spread pricing models within their health plans. Plan sponsors can use these insights to demand better accountability and drive cost savings during PBM contract negotiations.",
+      "title": "New PBM Disclosure Rules Expose Opaque Compensation Structures",
+      "summary": "Mercer analyzes new regulatory disclosure rules designed to bring transparency to PBM compensation and pricing practices. This shift impacts self-funded employers by requiring greater scrutiny of broker and PBM contracts, fee structures, and hidden revenue streams. Plan sponsors must use these insights to demand more transparent, pass-through arrangements and better manage pharmacy benefit costs.",
       "source_line": "Source: www.mercer.com; Wed, 02 Dec 2026 22:06:32 GMT",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDUyUHl3T25xclhvZnV6NTdqX3p1ZzBZSVJPYkczWG53UWxOcUhEaW1SVk00aEpPclA5SnVfaEVUMDFCQi14Y0MtTk9MZ2VEaW9GVVU3TXBWcGxjbDRwRmhkdFI2X2NhUWMtTUJHMk92N1k5SGFmNjVFdi1ITXQzb010VGFWNWQwSXgzYThlcWNHc0Y4R25BaWxwNXlNNS10cVVGbHRNeWNRUGdST2RmNFRBdUQ4YXlvUU1n?oc=5",
       "source_name": "www.mercer.com",
       "date": "Wed, 02 Dec 2026 22:06:32 GMT"
     },
     {
-      "title": "South Carolina Lawmakers Tackle PBM Pressures and Pharmacy Closures at Roundtable",
-      "summary": "State lawmakers and healthcare stakeholders held a roundtable in Murrells Inlet to discuss the compounding financial pressures PBM practices place on independent pharmacies, leading to widespread closures. The spotlight on PBM reimbursement models highlights ongoing state-level legislative scrutiny that impacts the broader pharmacy benefit management landscape.",
-      "source_line": "Source: WPDE; Thu, 03 Dec 2026 00:53:48 GMT",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmRsV0ZYcER5bVFNRmdTYUFkWUFTRUk1eWpDcFlCOGdVVXpReEVqWkZBdEl5bG5Tel9XaW1nOUVBVWNsbnB4RjVOcFhwd0RTanlDVnZWODl3QjBCa2lOaDR4RXpPZmxXVFl4RVd4OGNsZHUzVlRqQV9ROVBlLUZ6ZEZJRmo2aTVNcWFtREFxSUctOGZPcVFQcTlLcWE5dDdNWDNOSjFOQm5Cb0UxUkZ2ZHRMM2N0Tm8?oc=5",
-      "source_name": "WPDE",
-      "date": "Thu, 03 Dec 2026 00:53:48 GMT"
+      "title": "South Carolina Lawmakers Spotlight PBM Pressures Driving Pharmacy Closures",
+      "summary": "A roundtable discussion in Murrells Inlet, South Carolina, highlighted how Pharmacy Benefit Manager practices and reimbursement pressures are contributing to independent pharmacy closures across the state. This regional focus on PBM business models reflects broader legislative scrutiny that impacts employer-sponsored pharmacy benefit designs and pharmacy network availability.",
+      "source_line": "Source: WCIV; Thu, 03 Dec 2026 11:29:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcXk0Qjl0d3F1LV9UZHFfSkZzaWp1RXlCYm1MQy15QnpXQ2lYbmoxUVcyRDVIZ0JwdFZ2U3UzMHdKOS1pTFU3QmtHVXpWUFNrQkYwTzlvck0zTW9mbFo2eWdkdlF5NDJmT0pkRHF5dmF1QlBZeVVLenA3cDZwNC0xSVJnM0hTV3Y0eGYydEp5a28yamRUT1liWUV3NWdJUGNRTzBEZ0ZseVRsUzBFZVF0MU10ZG1PRDZ3NHZwalFia041Q1B6ZTRJX2I0UEZmMGs?oc=5",
+      "source_name": "WCIV",
+      "date": "Thu, 03 Dec 2026 11:29:46 GMT"
     },
     {
-      "title": "Employers Accelerate Health Benefit Cost Management Strategies for 2026",
-      "summary": "A new Mercer survey reveals that employers are intensifying their focus on health benefit cost management amid rising medical and pharmacy expenditures. For self-funded employers and PBMs, this heightened emphasis on cost control drives demand for aggressive pharmacy benefit strategies, utilization management, and alternative pricing models.",
-      "source_line": "Source: www.mercer.com; Thu, 03 Dec 2026 06:29:46 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVN5ZXhtZzhITzBCdW43TmhNbjBjSXpHYk9zM19lQW5xTGFPMC15Z3BWMXpyT05GT2hFSVVIQ3RUcWoxV2FQRmx2OVYzX25NakxGeXBxU3RrSVlFcEx5TnFwaUVPZWxHZUlSVWlmNC1kWVd2Sm5IeWRTUXlHUk1SWk5xYUFTenQxbWZpR3NJRFhraUJHOUE4MnZ5cXpDZGxCSHUyQUIwa294WHRabVQ2dkhYUlZzNXVaQnBUQnloNA?oc=5",
-      "source_name": "www.mercer.com",
-      "date": "Thu, 03 Dec 2026 06:29:46 GMT"
+      "title": "Low Humira Reversion Rate Following VA Biosimilar Switch Highlights Employer Opportunity",
+      "summary": "Data from the Department of Veterans Affairs shows that very few patients returned to brand-name Humira after being switched to the biosimilar Hadlima. This demonstrates high clinical acceptance of biosimilars in practice, offering self-funded employers a strong precedent for implementing aggressive biosimilar formulary strategies to reduce specialty drug costs.",
+      "source_line": "Source: Managed Healthcare Executive; Dec 3, 2026",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnd2OHRrTFRrSG1lMmtLcWZpWFRwTjZFb2x4NVdhbURIemdOWlF2dUxpTmh3UUk1cEtDQzJFUmhVNER4dnpubTFPWldITnZrS2FVNUNuclQ4Q21mbVNndG43cUprbWNndDRZQXJ2aWlCdTRjcUFZQ01sSWRBMFR4Z045YnFabFBGd2x2QlFDbDdGWFZNZ21ydUkxV0Z2RFBONFRlUk5KaGdwVDhoUHIzME92MmE?oc=5",
+      "source_name": "Managed Healthcare Executive",
+      "date": "Thu, 03 Dec 2026 15:43:45 GMT"
     },
     {
-      "title": "Senator Hawley Calls for Immediate Pause on 340B Rebate Changes",
-      "summary": "Senator Josh Hawley has demanded a pause on recent 340B drug rebate modifications, drawing scrutiny to how manufacturers and covered entities interact within the program. This policy friction impacts the broader drug supply chain and specialty drug cost dynamics that affect self-funded employer health plans. The scrutiny highlights ongoing regulatory volatility surrounding the 340B program and its indirect influence on commercial pharmacy benefit costs.",
+      "title": "Alternative Funding Alone Cannot Resolve Employer Benefit Costs, Says Provant CEO",
+      "summary": "The CEO of Provant Group argues that relying solely on alternative funding programs is insufficient to solve the escalating healthcare cost crisis facing employers. Self-funded employers are reminded that comprehensive benefit strategies and proactive cost management are still required beyond niche funding solutions.",
+      "source_line": "Source: Insurance Business; Thu, 03 Dec 2026 16:39:17 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNnBGQTVSbU5jRlZzNlVzazBNTl9yenp5eF94eFY2V2l2NnF1djVWQ1JLOUZiX3REQjJyOFhKbGJiNzdScE5qMXN0Z3VlY0RYZjhhVzlTT3BLM1ViSmREbkZ3V25rTzdKeWQtaUJGMkhrTjl3SzBmYm41b09CMkQ5cldaTlBISzQ0NUQ3UkFWc1B6SFYzLThMUnpyRi1tRHd2aU81QkU4cDVtQkw0MEJTRzBrZ0tUWGI2Z1dFeHZ1WE1fb3ljWmU0OHRPOUJ6ZWdYQkNSbk1iNFZnNnhILWh2WA?oc=5",
+      "source_name": "Insurance Business",
+      "date": "Thu, 03 Dec 2026 16:39:17 GMT"
+    },
+    {
+      "title": "Payer Biosimilar Switches Reduce Copay Assistance for Patients",
+      "summary": "A study published in AJMC highlights that payer-mandated switches to adalimumab biosimilars resulted in lower copay assistance utilization for patients. This shift underscores the complex financial dynamics of biosimilar adoption for commercial health plans managing specialty drug costs. For self-funded employers, leveraging biosimilars drives down plan-level net costs, though plan sponsors must monitor the downstream out-of-pocket impact on members.",
+      "source_line": "Source: AJMC; Thu, 03 Dec 2026 15:01:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUVSS1V5VDZJREdJcFItZkY3Y0tDWldaWVZKMUotRjdaMi1fNVE5V3QxaHhSTzVYeEt3dXZpa1dTU21KdndaT1pUNkdHQ21LRkVObkJoeTY2NzVFRkltX21ycFpFV09UbGNBaE5iUFJHTWFIUnJhUXFQNmZiaFQzX2RnSDdERk5HZVRlVG94Qk9MQWcwZVEw?oc=5",
+      "source_name": "AJMC",
+      "date": "Thu, 03 Dec 2026 15:01:57 GMT"
+    },
+    {
+      "title": "Biosimilars Impact Oncology and Immunology Economics",
+      "summary": "This article discusses how biosimilars can reshape the economic landscape of advanced care in oncology and immunology. This is directly relevant to self-funded employers and PBMs managing high-cost specialty drug spend and formulary optimization.",
+      "source_line": "Source: www.lupin.com; Thu, 03 Dec 2026 09:19:04 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1JMLTRqeWRNdzhfMHlEN002aFo5eURFd3Ffb0Q1dGNSb0dxS0g0RWZaWmNTZXdjVEFlWExpYkxmSHo3NWNObTZrTTU3enhkX1pmSWpCN1gzMXJfZnA4M3FodjVXMm9SWFI3elRTSzFraV9iZGxwZVdVbXNPd3h3MVd6ak5DVWZWSktxOFJOaThNV0YweVo4cW9kYjFtdWtfOVNyRnR5c0FTcEtmbDNWREFoeHJlX0hiQ3BxTy03aGF6V2RMNlVneEpMcVY5ODZvLWo5TQ?oc=5",
+      "source_name": "www.lupin.com",
+      "date": "Thu, 03 Dec 2026 09:19:04 GMT"
+    },
+    {
+      "title": "Senator Hawley Demands Pause on 340B Rebate Changes",
+      "summary": "Senator Josh Hawley has called for a halt to ongoing modifications in 340B drug rebate policies. This political pressure highlights the ongoing regulatory and legislative volatility surrounding the 340B program, which directly impacts drug pricing and supply chain dynamics for self-funded plans.",
       "source_line": "Source: Wisevoter; Wed, 02 Dec 2026 21:13:45 GMT",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16T1c2dmZqZTlGeWN4QUVDdlZQeHRyRVNSejlHdXN6dlNKa29pQjBRTzFmSnhseWdsaG54d2dNNXg4bUtJaC1pRERYX3c3LTdNWXAxdTF0blpxNThGVXZLRjlQM1o0emtmT0tyZmcyN2ZUU2IzR2Qtb2Rwb0tGSDA?oc=5",
       "source_name": "Wisevoter",
