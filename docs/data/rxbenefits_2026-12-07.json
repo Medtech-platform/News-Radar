@@ -1,0 +1,32 @@
+{
+  "date": "December 07, 2026",
+  "date_short": "2026-12-07",
+  "total": 3,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-07.xlsx",
+  "articles": [
+    {
+      "title": "Employer Group Releases New Toolkit to Strengthen PBM Contracts",
+      "summary": "A new employer-focused toolkit has been released to help self-funded plan sponsors negotiate stronger pharmacy benefit manager contracts. The resource addresses complex PBM pricing models, transparency demands, and cost containment strategies. This directly impacts self-funded employers seeking greater accountability and financial control over their pharmacy spend.",
+      "source_line": "Source: MedCity News; Sun, 06 Dec 2026 15:45:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnZKMS1FLU5ZVmVTRzV1QVZrWWJaQjJHdjVEYU1jSW43VnZoSXJPSURpay1TV1BxYlZodW1BTUFub0xFN3hqLXhsTDMteEplYm40bllaclNBR3hlbDZndmtPbHRucS1kMEltMnV2RDloUXlCbVJDMHRud1VKNnRUVDZQUGt3TzIzTW9mZE53ak9mTTdxU0hxdGM2Mzk?oc=5",
+      "source_name": "MedCity News",
+      "date": "Sun, 06 Dec 2026 15:45:31 GMT"
+    },
+    {
+      "title": "National Alliance Releases New Toolkit for Evaluating PBM Contracts",
+      "summary": "The National Alliance of Healthcare Purchaser Coalitions has launched a comprehensive toolkit designed to help self-funded employers evaluate and optimize their pharmacy benefit manager contracts. This resource equips plan sponsors with standardized metrics to scrutinize pricing models, transparency, and rebate retention. The release underscores growing pressure from employer coalitions for greater accountability and transparency in PBM partnerships.",
+      "source_line": "Source: Wisevoter; Sun, 06 Dec 2026 15:53:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3FsYzNNQUxqUXpZYkExcTUyLV9qcUV1ZEZWQ3RIWGtBeUxMUnhMM0lUNGpmLUtEZ3BXaElPSk9vNnQxOUI5RFU2dmFaQ2VrYjNkSTBPbkRkTWowNmxlQ3hRN2p6XzFjaXRjY3lNd2VERmkwLUNnSDJLajF5VnVab0hVZjhHTFRMV0E?oc=5",
+      "source_name": "Wisevoter",
+      "date": "Sun, 06 Dec 2026 15:53:00 GMT"
+    },
+    {
+      "title": "Arkansas Pharmacy Law Poses Hurdles for Potential CVS Health Split",
+      "summary": "A pharmacy group CEO warns that CVS Health's potential corporate split into two companies may violate a 2025 Arkansas pharmacy law regulating PBM operations and pharmacy ownership. This development highlights the growing state-level regulatory complexities facing major PBMs and integrated healthcare companies. For self-funded employers, aggressive state legislation targeting PBM structures could impact network availability and pricing models in the region.",
+      "source_line": "Source: Northwest Arkansas Democrat-Gazette; Sun, 06 Dec 2026 03:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkM5dHJHT2JiN21hMXRWRENtaDE0T1BRWjBFZmxndkRzdWloQkxBei0zRVRSd0g3aDNpT09pUUsyYTVLYk1IS3MyaUN5Y2lRZ2N1MWotZUxESDlaeWlhbXpvajNFUXk1VnVNaTNsYl9nTm1VRmhZVmszMU4xWjFEblJydXdfWEctWjJDUXhB?oc=5",
+      "source_name": "Northwest Arkansas Democrat-Gazette",
+      "date": "Sun, 06 Dec 2026 03:00:00 GMT"
+    }
+  ]
+}
