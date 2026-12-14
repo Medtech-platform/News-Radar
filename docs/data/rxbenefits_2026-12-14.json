@@ -1,0 +1,24 @@
+{
+  "date": "December 14, 2026",
+  "date_short": "2026-12-14",
+  "total": 2,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-14.xlsx",
+  "articles": [
+    {
+      "title": "Scaling Electronic Prior Authorization to Streamline Pharmacy Benefits Management",
+      "summary": "Industry discussions focus on scaling electronic prior authorization (ePA) to reduce administrative burdens and delays in drug access for commercial health plans. For self-funded employers and PBMs, implementing efficient ePA solutions is critical to controlling specialty drug costs while improving the member experience. Improved automation helps prevent care bottlenecks and lowers operational friction for plan sponsors managing complex specialty pipelines.",
+      "source_line": "Source: Modern Healthcare; Mon, 14 Dec 2026 06:56:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVBFSTVSSkh4NEwtbTd0SVU5UUVVTVZiS3F0aGkzTlFRRjBOYmtLc1Jqd1MwZVJ6ei1CUWg4M0NYQUxtZk9QMUpKTkVYYVJPdkNGQ0dCd1dUU3h1U2Y4YnBQb0JZdkFRcUdXMUh1cWJTaGpGZnd2UHJUay0yZlBqVF9BRXA1dFpwVjQxMXUwQ3RtMTA0RTdGZmNpQ1paNVNzeUdrX3lFcjg1R3ZrYnZFVVhR?oc=5",
+      "source_name": "Modern Healthcare",
+      "date": "Mon, 14 Dec 2026 06:56:38 GMT"
+    },
+    {
+      "title": "Plan Sponsors Urged to Audit TPA Practices to Mitigate Fiduciary Litigation Risk",
+      "summary": "Self-funded plan sponsors are increasingly vulnerable to litigation regarding employee benefit management, prompting legal experts to advise proactive auditing of Third-Party Administrators and pharmacy benefit practices. For self-funded employers, ensuring fee transparency and contract compliance is critical to avoiding fiduciary liability under ERISA. This development highlights the growing necessity for robust oversight and transparency in managing employer-sponsored health plans.",
+      "source_line": "Source: The National Law Review; Sun, 13 Dec 2026 17:48:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdlhENUI5cjVPdEFXME13OUJIY2pIM01IUGVGOW5oUGpzMENaeE1YSFVYV2VHVDI5bTlIU3gzc21ueEY1dUFma1UzWWZoaWZHT1QyTndoekh0dVhCeGJXQVU5UW9iVG1FZjlWSmF2WEZiS3VWekc1MzEzbFBHd2RTSUxLaW5XMW04b2NIOXVYWXFpbjlncm1Qb2FSUF9Rc2NfRklMNm90ONIBrAFBVV95cUxOWXNUaEhhdEEtaW5mQ1FxVTNZS2c0aDNjUGRqdm1Dc1hJejdoalhPa1lqVHFiUXl3NUtpSzVSTXdSYUhjdU9wZllMNG9qbGJXaVIwODRCNVg2a1NVUzFPRlF4b0xoc3I3SDZlTlRnZVRreE1CbmtoUmpRbGFZN0JCMkw1ajVLS05YVkFuNTRiVTFPLUZadmpQcmtEZ1QtdEtLbnNHOHhYZ000ZUhs?oc=5",
+      "source_name": "The National Law Review",
+      "date": "Sun, 13 Dec 2026 17:48:05 GMT"
+    }
+  ]
+}
