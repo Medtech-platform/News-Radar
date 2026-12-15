@@ -1,56 +1,64 @@
 {
   "date": "December 15, 2026",
   "date_short": "2026-12-15",
-  "total": 6,
+  "total": 7,
   "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-15.xlsx",
   "articles": [
     {
-      "title": "Analysis of the 340B Rebate Pilot Implications for Employers",
-      "summary": "Managed Healthcare Executive examines the ongoing developments and industry implications of the 340B rebate pilot. As pharmaceutical manufacturers increasingly alter how 340B discounts are administered, self-funded employers and PBMs must monitor potential impacts on drug pricing, supply chain dynamics, and overall plan costs.",
+      "title": "Analysis of the 340B Rebate Pilot and Employer Impact",
+      "summary": "This article examines the ongoing developments surrounding the 340B rebate pilot and its broader implications for pharmaceutical supply chains and drug pricing. For self-funded employers and PBMs, shifts in 340B policies directly influence overall drug costs and manufacturer discount structures.",
       "source_line": "Source: Managed Healthcare Executive; Mon, 14 Dec 2026 23:16:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUZtVVYtR3FOX1ViQWprVGlZWTVGc3lILV9LMVVTZTNXdGY1UWljYUthaENXb1BhTlFjMDQ5aEN1QUd2dFBZZW9sN1dTTzJLeGFTTzBRRUR6aXhhR1VZOVlkLVRxVGhPVk1FQ05lSUVBdm5jMmo0eEZicUZRMUw2UzBZaTQ3RWx5U3NMRUxZRHlxY29MNWdtdmVqalRUVEU?oc=5",
       "source_name": "Managed Healthcare Executive",
       "date": "Mon, 14 Dec 2026 23:16:00 GMT"
     },
     {
-      "title": "House Passes Bipartisan Healthcare Price Transparency Package",
-      "summary": "The U.S. House of Representatives overwhelmingly passed a sweeping healthcare price transparency bill aimed at increasing data availability across the industry. For self-funded employers and PBMs, this legislation accelerates the push for greater cost disclosure, potentially impacting benefit plan design and contract negotiations.",
-      "source_line": "Source: BenefitsPRO; Tue, 15 Dec 2026 06:42:06 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVgyaDVNSzMtVlRCODR5T2N1am4tMmFZSnBYSUlWNGhxbWVWY0gzMHhSTTlkcm0xeDI1RFlYaHVKU19RQ0U5Ymt3Zy15dWpKcDJFWXc3YWZFaFUyUFY4SGpVbThaV1RLLV9Zd2w1eVJYLUtnNmVpNWh5YmlUS1hlSVRQSk5mMUFPNTZ1dlRtVzVqRlJIOHJB?oc=5",
-      "source_name": "BenefitsPRO",
-      "date": "Tue, 15 Dec 2026 06:42:06 GMT"
+      "title": "Tampa General Hospital Sues Eli Lilly Over 340B Drug Discounts",
+      "summary": "Tampa General Hospital has filed a new lawsuit against Eli Lilly, reigniting a high-stakes legal battle over pharmaceutical manufacturers restricting 340B drug pricing for contract pharmacies. This ongoing conflict directly impacts the broader 340B ecosystem, which influences drug acquisition costs, plan sponsor liabilities, and overall specialty pharmacy economics.",
+      "source_line": "Source: Fierce Healthcare; Tue, 15 Dec 2026 10:27:54 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFpUMWVRNllzSXgza2RWb3JwTHluLVpKS3RGbXloSVZCNlcyWW9VQnpVczBQd28wYjdfenItUmdqa2VIaElMNkVkOVRjRVVoWW5FR0tua1UxaktuZ0ZFT1VDUzFTNkxKaTd5aG95dnJYdF82b01hU1laaFU1WmZxNktBUVFydTloZUU5d19VTklPZWsteVVndmRYNEtxa1BDTW8tc0o3NDh2WWM?oc=5",
+      "source_name": "Fierce Healthcare",
+      "date": "Tue, 15 Dec 2026 10:27:54 GMT"
     },
     {
-      "title": "Small Employers Must Scrutinize PBM Contracts to Control Costs",
-      "summary": "The article highlights how small and mid-sized self-funded employers often overlook their pharmacy benefit manager contracts, leading to hidden fees and inflated costs. For PBMs and employers, this emphasizes the critical need for contract transparency, rigorous auditing, and effective cost-management strategies in the commercial market.",
+      "title": "House Passes Bipartisan Healthcare Price Transparency Package",
+      "summary": "The U.S. House of Representatives overwhelmingly passed a broad healthcare price transparency package aimed at shining a light on medical and pharmacy costs. For self-funded employers and PBMs, this legislation increases pressure on pricing disclosures, potentially altering how benefit plans evaluate health costs and negotiate contracts.",
+      "source_line": "Source: BenefitsPRO; Tue, 15 Dec 2026 06:58:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVgyaDVNSzMtVlRCODR5T2N1am4tMmFZSnBYSUlWNGhxbWVWY0gzMHhSTTlkcm0xeDI1RFlYaHVKU19RQ0U5Ymt3Zy15dWpKcDJFWXc3YWZFaFUyUFY4SGpVbThaV1RLLV9Zd2w1eVJYLUtnNmVpNWh5YmlUS1hlSVRQSk5mMUFPNTZ1dlRtVzVqRlJIOHJB?oc=5",
+      "source_name": "BenefitsPRO",
+      "date": "Tue, 15 Dec 2026 06:58:46 GMT"
+    },
+    {
+      "title": "Eli Lilly Faces Renewed $11.9M 340B Lawsuit From Tampa General Hospital",
+      "summary": "Tampa General Hospital has refiled an $11.9 million lawsuit against Eli Lilly over restrictions on 340B drug pricing delivered through contract pharmacies. This ongoing litigation highlights the broader, high-stakes battle between drug manufacturers and covered entities that ultimately impacts drug cost dynamics and supply chain economics relevant to self-funded health plans.",
+      "source_line": "Source: BenefitsPRO; Tue, 15 Dec 2026 14:12:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHVmazdmSExWaVV6dEY0NUEzNTJiS0dxR0dLcU1GQTdBcjdGTDVJSlJ1Vm50elJDT2NHV0tGbE5ka296OWc4UTJheFNNdHJvejFaREdMenZOY3NXa2JGVUw1RWdUc1pSdnR3NTNWbjRIX0M4SDltRDFfellLVTBDZ2xVQU9Jc1BKVXUzck9rZjhPWWROUmRCekFQSEg?oc=5",
+      "source_name": "BenefitsPRO",
+      "date": "Tue, 15 Dec 2026 14:12:38 GMT"
+    },
+    {
+      "title": "Small Employers Must Scrutinize PBM Contracts to Control Rising Health Plan Costs",
+      "summary": "Small and mid-sized self-funded employers often neglect their pharmacy benefit manager contracts, exposing themselves to hidden fees and unfavorable pricing terms. Increased scrutiny and negotiation of these agreements are essential for controlling total plan spend and ensuring alignment with employer interests. This highlights the growing market demand for PBM transparency and specialized advocacy tailored to smaller self-funded groups.",
       "source_line": "Source: BenefitsPRO; Mon, 14 Dec 2026 18:59:03 GMT",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEZSWmcxMVFIVUZQSWxLSld1dVEwcnJ1cnp3QXVyYXZNcTFMc3AzUllXTHVzZ3RObHdvSkdDMjY1bWIzMlRERVJvZVRwZzJrX1c3bFJSZHpXT1lSTy10elhvclJQeXM3UjFvYWxPQURyV01qSHA3dl9wQmNiV3lsZm15d3pYUXhSOGdHRFM3RGt4RnZrdGJDZmRCOA?oc=5",
       "source_name": "BenefitsPRO",
       "date": "Mon, 14 Dec 2026 18:59:03 GMT"
     },
     {
-      "title": "Senator Bill Cassidy Discusses Drug Pricing and 340B Reform",
-      "summary": "Senator Bill Cassidy outlines legislative priorities focused on PBM transparency, drug pricing reform, and restructuring the 340B drug pricing program. These policy debates directly impact self-funded employer health plans and PBM cost management strategies.",
+      "title": "Senator Bill Cassidy Discusses Drug Pricing and 340B Reform Priorities",
+      "summary": "Senator Bill Cassidy outlines federal legislative priorities focusing on drug pricing transparency and 340B program reform. These potential policy shifts directly impact PBM operations and the cost structures affecting self-funded employer health plans.",
       "source_line": "Source: The American Journal of Managed Care; Mon, 14 Dec 2026 22:34:28 GMT",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaW9FZ2VUSm1wM3lZa015UHBWODN6akdVZ19ySjZVVDVvUnZ1Y0ZtODlwT1R0QzNnWnpSUXhVTHBlMUsyVXFpWC1zTDhfS0psN3ZiOW1aX0FoYzRaNEo5aURsLUc4TmhvSUdNT1A5SllYOHpUQ3lOclVVYWU4NkJhNlRBUmNkMGtYVm9JMW1YMWVnUQ?oc=5",
       "source_name": "The American Journal of Managed Care",
       "date": "Mon, 14 Dec 2026 22:34:28 GMT"
     },
     {
-      "title": "Congressional Committee Changes Signal Continued PBM and Health Plan Oversight",
-      "summary": "A new analysis from Foley Hoag examines how leadership shifts in the 120th Congress will shape health care oversight, with a specific focus on pharmacy benefit managers, health plans, and providers. This congressional scrutiny directly impacts self-funded employer health plans by driving potential federal transparency and pricing reform legislation. PBM and employer stakeholders must monitor these committee developments as legislative pressure on drug pricing and rebate practices intensifies.",
-      "source_line": "Source: Foley Hoag; Tue, 15 Dec 2026 01:58:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYnRIaS1qRWxoMEFzOEJoX01OTEZWYlEtQXVoS0R6ZHhMLWYtZWUzaXhKS20tWlhZcTY0OF9BcmNWYmFxazZvLWR6eE0ySUMyQ255ZEZRZGl4OU5QUmJlcEtYRGFTSlhTMmxCa0lKcTdMNzZRbzZ4SUxzbkxrWWJwSFJZS2U2cDFKcmJIekduaHNfdVFabUtRQnFiaVRSLU56R1RQYWNfc3JORnAyRHRDM3JBOVpsNDVKbjBOVnc2a1Z3dHlQc1k2eTdtMklTbU0tNjdLc0xlQTVieGtaVEgtcUpqMndiRkZJNWRIeHRBdkZ2V3podFFWSFBNWW9FRVFzdGZoaERoSHNjb2p1cFdHQQ?oc=5",
-      "source_name": "Foley Hoag",
-      "date": "Tue, 15 Dec 2026 01:58:05 GMT"
-    },
-    {
-      "title": "CVS Health Restructuring Signals Major Shift in Integrated Healthcare Models",
-      "summary": "The potential breakup of CVS Health highlights the ongoing challenges of managing massive, vertically integrated healthcare conglomerates that combine retail pharmacies, PBMs, and insurance. For self-funded employers, this structural shift underscores the volatility in the PBM market and may influence how pharmacy benefit services are contracted and delivered.",
-      "source_line": "Source: NPR; Mon, 14 Dec 2026 22:40:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHF3MUFpaGZIMTZLVXBmN1g1RU1rdDhQMzhhbm56dUVWczlGejMxMDh1WjVKNTdmdVJSZ3JTdFY0UTRTX0ZYWDVoNXFfdTlzVXhpY2tOWjU5THdfbHdUYnRseGp4cnRvVk50dnU0S0xuSzQ1QXdfWDJDNWxienpETTR0MHVlV1ppV3duVW5mVXg3MTBuSE1YQUJLdi1GM29CY0JNNnFSWUxxaWs?oc=5",
-      "source_name": "NPR",
-      "date": "Mon, 14 Dec 2026 22:40:56 GMT"
+      "title": "Teva Launches Interchangeable Denosumab Biosimilars in U.S.",
+      "summary": "Teva has launched two interchangeable denosumab biosimilars in the U.S. market, expanding competition for high-cost specialty drugs. This rollout offers self-funded employers and PBMs significant opportunities to lower specialty medication spend through increased biosimilar adoption and formulary optimization.",
+      "source_line": "Source: Quiver Quantitative; Tue, 15 Dec 2026 13:12:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUWd5cDI4TmljV3BrM3RxRENzamdmR2tCZjQ1MHZNRFJUSXQwdDg0UmZNbXhCeXZmTnAwX2lCV3FRZTVmUmEySGVPMjVPRUEtSjlqaEFFWDNRbVRSOHctd25VdlI0X0Y2bnZjeFNTWXhQQjViMW5xTks3cmg2V3ViZFdVeE5DX3dQNlRNT1dObnB3VnA1QTR4SW1qdy04NkRrd3hKZW5lVVItOUoxUW1PV0hjOW02WElraTByQ3Vob2ZPRzZKSVRrU051LTVWbUttdzhFTlJXRVVXTWZydjJj?oc=5",
+      "source_name": "Quiver Quantitative",
+      "date": "Tue, 15 Dec 2026 13:12:00 GMT"
     }
   ]
 }
