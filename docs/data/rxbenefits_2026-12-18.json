@@ -1,0 +1,32 @@
+{
+  "date": "December 18, 2026",
+  "date_short": "2026-12-18",
+  "total": 3,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-18.xlsx",
+  "articles": [
+    {
+      "title": "UnitedHealth Restructures Pharmacy Units Amid Rising PBM Scrutiny",
+      "summary": "UnitedHealth Group is reorganizing its pharmacy benefits and services divisions as political and regulatory pressure mounts against major PBMs. This structural shift highlights how external scrutiny on pricing practices and vertical integration is forcing major health conglomerates to adapt their PBM operations. For self-funded employers, this reflects an increasingly volatile PBM market where transparency and operational changes may create new strategic considerations.",
+      "source_line": "Source: The Daily Upside; Thu, 17 Dec 2026 05:07:08 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHd2YXNlWFdOLWZuemlJY3JZUlpNT2pUa2NqaHhoeE02WGRHM2FDY29pSFczbXJ0M0k4WW1aVGdrV3VYWHQzOUdRZWI2WEF0YmtlSzNCTFozUWNkVEhPMDh0LXdZZjZNRkxvMmVLYWF0Z2tZSlJ1cWxucGF5UEx5UVZTVzd6Z0lpTTFGYW16OWtTMlQzbzhHY2FfbHY0N1dFNXNjdEVxWXVULWVrMDlXaU02THR6amRSOV85aWdoVWQyU2xCc0RTVVRZc2RkSlNacFY0NFF3?oc=5",
+      "source_name": "The Daily Upside",
+      "date": "Thu, 17 Dec 2026 05:07:08 GMT"
+    },
+    {
+      "title": "UnitedHealth Group Restructures Pharmacy Division Amid Regulatory Scrutiny",
+      "summary": "UnitedHealth is reorganizing its pharmacy services division in response to intensifying regulatory scrutiny and antitrust pressure surrounding PBM business practices. This structural shift highlights the growing operational and compliance challenges major PBMs face, which could alter how self-funded employers contract for pharmacy benefits. Plan sponsors should monitor these organizational changes for potential impacts on pricing transparency and service delivery.",
+      "source_line": "Source: Healthcare Dive; Thu, 17 Dec 2026 17:44:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjN4bnBxY3NBeXM3MGE2R1NfaWQ2RnlneGRRcVY5bTdmQ0NNeElqVEt0cGFrMkNHS2ZNb25jUWJhT1lWYnN1SHNnSDc0alFYRm9KcmpnUXJ3YjVfQ0o1eklaTXVidE9yLS1oeFJqeFNiQWNEN1M5bXRHMXR0TDNWLVZDcTg0QzhsYi1SOW1LOHU1bmlkUE9JWERjbGhyRXo2Y0xr?oc=5",
+      "source_name": "Healthcare Dive",
+      "date": "Thu, 17 Dec 2026 17:44:51 GMT"
+    },
+    {
+      "title": "UnitedHealth Group Restructures Optum Rx Into Standalone Unit Amid PBM Scrutiny",
+      "summary": "UnitedHealth Group is reorganizing its Optum Rx pharmacy benefit management business into a standalone operational unit. This structural shift comes as major PBMs face intense regulatory, legislative, and market scrutiny regarding pricing models and transparency. For self-funded employers, this move highlights potential changes in PBM market dynamics and corporate alignment as the industry responds to mounting pressure for reform.",
+      "source_line": "Source: Insurance Business; Thu, 17 Dec 2026 13:22:33 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNblRvNmw4Q2JjN3NqaFlzRjFqVTJyVFVuaU44NmFzQks0VzIyZngtM0RHN1pvZjhZV3J3ZHc3c2xnT1NmYzZnNEV0dkQxMlZpYXNKTTNRcy1IcUpjNGhvS3hVeThuYjM2SG1JbGxuWW9Cbng5WnJJTjdrWmNpbnpqVFdudjM1SzZxclctNm44Q3RlOGRfdEpkeUVuS2hyQzVxOVl4N1p0N1NMeGE5VEFvTTcwMl9NM0dBeXhaSGt0Z0o2ZDhWTEZtMWdGaUVPQmItaE5uaThn?oc=5",
+      "source_name": "Insurance Business",
+      "date": "Thu, 17 Dec 2026 13:22:33 GMT"
+    }
+  ]
+}
