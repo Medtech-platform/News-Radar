@@ -1,80 +1,48 @@
 {
-  "date": "December 19, 2026",
-  "date_short": "2026-12-19",
-  "total": 9,
-  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-19.xlsx",
+  "date": "December 20, 2026",
+  "date_short": "2026-12-20",
+  "total": 5,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-20.xlsx",
   "articles": [
     {
-      "title": "Novo Nordisk to Undercut Eli Lilly on Pricing for New Obesity Drug",
-      "summary": "Novo Nordisk is planning to price its upcoming obesity medication lower than competitor Eli Lilly's products to gain market share. This pricing competition is highly significant for self-funded employers and PBMs managing spiraling GLP-1 benefit costs, as it could introduce downward pressure on net drug prices and alter employer coverage strategies.",
-      "source_line": "Source: BioPharma Dive; Fri, 18 Dec 2026 17:07:50 GMT",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5",
-      "source_name": "BioPharma Dive",
-      "date": "Fri, 18 Dec 2026 17:07:50 GMT"
-    },
-    {
       "title": "Hospitals Seek Emergency Block on 340B Rebate Pilot",
-      "summary": "Hospital groups are petitioning an appeals court for an emergency injunction to halt a contested 340B rebate pilot program. This legal battle impacts the broader 340B drug pricing ecosystem, which directly influences specialty drug costs and cost management strategies for self-funded employers.",
-      "source_line": "Source: Fierce Healthcare; Fri, 18 Dec 2026 21:48:01 GMT",
+      "summary": "Hospital groups have filed an emergency request with an appeals court to halt a controversial 340B drug discount rebate pilot program. This ongoing legal battle over the 340B program impacts drug pricing dynamics, manufacturer restrictions, and supply chain integrity, which carry broader cost implications for self-funded health plans.",
+      "source_line": "Source: Fierce Healthcare; Sat, 19 Dec 2026 09:48:03 GMT",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2ZHZ3lUbW5ybUFWNklDcjItS19ELXR6cWNIOV9PbGo4N2NKQk5HUUozcnFyVVowYWQyV3ZnZDB5S3lybkxlVVZ1VFNQS0VwRkYzdXN4RjJPeTVDUWFQVUtrblZSVFVqX1MtbWdOQnpiT0l6ZzBKZklKS3lfZkN1MW5LUVhFZG1lR0VwZU1HekpFN3ctckExUmZ2WFdvUEhsQVFZZ2puZG9TUFBK?oc=5",
       "source_name": "Fierce Healthcare",
-      "date": "Fri, 18 Dec 2026 21:48:01 GMT"
+      "date": "Sat, 19 Dec 2026 09:48:03 GMT"
     },
     {
-      "title": "Senate Nears Vote on Major PBM Pharmacy Reform Legislation",
-      "summary": "The U.S. Senate is poised to vote on major pharmacy benefit manager (PBM) reform legislation. This package targets PBM transparency, pricing models, and business practices, which could significantly alter operational compliance and contract structures for self-funded employer health plans.",
-      "source_line": "Source: Chain Drug Review; Fri, 18 Dec 2026 16:52:02 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdERGVUtHY1ZiLXhxb1M0Z0plbzVoLWRRQ2VJVVRDdjd5VmRxRVFZVW1wY2ctcVliODFBTF9KVEc2MFpQMGFKQzJmTXVEaE5POG9xdEx1di11M05fWFBxdXdMZ01HN0JFOGhYZ1g2Y3o2dkQ5bURKVnp0M1VsZG1wSDQtWjJuQWlXQVE?oc=5",
-      "source_name": "Chain Drug Review",
-      "date": "Fri, 18 Dec 2026 16:52:02 GMT"
+      "title": "Senate Nears Passage of Major Health Benefits Package",
+      "summary": "Senator Josh Hawley's clearance paves the way for the Senate to pass a comprehensive health benefits package. This legislation carries potential implications for employer-sponsored health plans, benefits strategy, and regulatory compliance.",
+      "source_line": "Source: BenefitsPRO; Sat, 19 Dec 2026 02:50:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hVkJfWllCenlSTFBEa21lWGxYVGNROEVFc0dzM0NCcy1qdVpFaU4tTzhnT2pmWnpNWEkycTYzRjJFZ2lpWGtXa0Jfamo5ZVdTcmY3STR5YTNNYWZjUTBRZ1NYWnVGQng5ZFlFVVZHNlpFZw?oc=5",
+      "source_name": "BenefitsPRO",
+      "date": "Sat, 19 Dec 2026 02:50:57 GMT"
     },
     {
-      "title": "Hospitals File Emergency Stay Against 340B Rebate Pilot Launch",
-      "summary": "Hospitals have filed for an emergency stay to block a 340B rebate pilot program scheduled to launch at the start of the new year. This legal battle over 340B pricing models directly impacts drug distribution economics and hospital supply chains, which are critical components of the broader pharmacy benefits landscape.",
-      "source_line": "Source: FirstWord Pharma; Fri, 18 Dec 2026 18:46:33 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96aHUwLTRMZUpPN1JmNzhmMFprT2xLa2JwVEM1REVlUWtyVnF0RUpjVmFzTV92amFmRkg3UXdzUEo3US1DTVFSTENLeG9lT1NrTXJR?oc=5",
-      "source_name": "FirstWord Pharma",
-      "date": "Fri, 18 Dec 2026 18:46:33 GMT"
+      "title": "CVS Health Confirms 2028 Corporate Split Amid PBM Scrutiny",
+      "summary": "CVS Health has announced plans to split its business operations by 2028, driven by mounting political and regulatory backlash over healthcare and pharmacy benefit costs. This massive restructuring of a major industry player signals increasing market disruption for self-funded employers navigating PBM contracts and integrated healthcare models.",
+      "source_line": "Source: scanx.trade; Sat, 19 Dec 2026 11:31:43 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck54RkUzb3BwanlUYlFBaGl1ZGxMcnVhMVBwdzJTMmJRY0phTm1Uc2tVV3JZSjY5LWtaX25Kbl9tdGxZbERHbjdrOUFvMk1FRXl4VUlmWTA0bE1LejBnMkQxazEyVmxrZi1yWmlFeUp2N1dxbjRFSGgtRXlXMUF5cUVMOWFka1M3MlhiNThTeDJiSENMWFpwVWtUdTRzYUZHd0I0T2hWWkRrQQ?oc=5",
+      "source_name": "scanx.trade",
+      "date": "Sat, 19 Dec 2026 11:31:43 GMT"
     },
     {
-      "title": "UnitedHealth Implements 2027 PBM Carveout Strategy",
-      "summary": "UnitedHealth is initiating a pharmacy benefit manager carveout approach, signaling shifts in how major health plans package and unbundle pharmacy services for employer groups. This trend toward unbundling directly impacts self-funded employers evaluating integrated versus standalone PBM models for cost containment and contract flexibility.",
-      "source_line": "Source: Healthcare Finance News; Fri, 18 Dec 2026 15:41:15 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd1hqcGRoUGZvNTNDRmFxWW1TMEE0cWU1dkVPTE1pOE5BNUVndWU4aHpuaS1sSXd6a0xFYmp3ZGR2NC1ZME9Nb3pPejRjQWJRMmk3NVVuTHdDbVk5Yl9pRUR5ang4X0g2R1pRVEJsYW9hTzBwUTRmcC0wb0xFX0lUNUYyTkZjTjg?oc=5",
-      "source_name": "Healthcare Finance News",
-      "date": "Fri, 18 Dec 2026 15:41:15 GMT"
+      "title": "Express Scripts and Prime Therapeutics Seek Dismissal of Florida Price-Fixing Suit",
+      "summary": "Major pharmacy benefit managers Express Scripts and Prime Therapeutics are moving to dismiss an antitrust lawsuit brought by the Florida Attorney General alleging price-fixing in insulin pricing. The litigation highlights mounting legal scrutiny over PBM pricing practices and rebate mechanisms that directly impact self-funded employer health plans. The outcome could signal shifts in how PBM contracts and pricing strategies are legally challenged at the state level.",
+      "source_line": "Source: Law360; Dec 19, 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlBVNHppQzJkaS1PRm1GR3VNTF9SLUkwN2hhbTlNRzNwWWFkanVURXY0Y04yMzg3dWpUTFZ0ZFVjcXJLZjI0YkVVMEtLWmtrNXdqNGtVbmtfd2VLdGV4SnVSQnY1cXVNV2FIakg1RVc3MGt0TXNMRGhKamhUT1c1UmcwSVZtRzlBdVk4cXp2N0RSVm9BYnNxdDYyaU4zdnVz0gFWQVVfeXFMT3RjbE50YW9XQzBFNF9kcEptX0tVS3lmdFFRTkRfT2twVW5nckN3ZWpLd05MZGhYUUlnSWpDRGRqcmpfMk1iZFl0QXhYbVFiZGpyMDgwMFE?oc=5",
+      "source_name": "Law360",
+      "date": "Sat, 19 Dec 2026 03:44:53 GMT"
     },
     {
-      "title": "UnitedHealth PBM Restructure Marks Retreat From Aggressive Vertical Integration",
-      "summary": "UnitedHealth Group is restructuring its pharmacy benefit management operations, signaling a strategic pivot away from pure vertical integration models. This shift highlights growing market and regulatory pressures facing major PBMs, which could impact how self-funded employers evaluate integrated health plan and pharmacy benefit offerings.",
-      "source_line": "Source: MedCity News; Fri, 18 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUxkTmo3b2pWRl94S1hEOWVGMVZjZHpMdlJEY1NRY0pRVjh6RlRkMWVFZkl0MnEyZnl3NXlLS0hqd3VKcGdzemVWaXFxT050NmxXTHpqa0txZ0piN25vVW1JbVJNcGhRazIwRHBhTXdWTENMLWdrTXFtMlYyMzNWVUZEaXFBVWhZa3ltdmIxaS05b0VLVF8ydHBRRWpEMmhSN0dxckZLWElBUVN6UWhCZXRiOA?oc=5",
-      "source_name": "MedCity News",
-      "date": "Fri, 18 Dec 2026 21:50:57 GMT"
-    },
-    {
-      "title": "Express Scripts Denied Preliminary Injunction on Tennessee PBM Reform Law",
-      "summary": "A federal court has once again denied Express Scripts' request to block a Tennessee law that imposes stricter regulations on pharmacy benefit managers. This ruling reinforces the ability of states to enforce transparency and oversight measures on PBM business practices, impacting how major PBMs operate regionally and potentially setting a precedent for similar state-level legislation nationwide.",
-      "source_line": "Source: Bloomberg Law News; Fri, 18 Dec 2026 14:28:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWJYbFBNMzZuaU55Zmh1al9FX2FZdUQ5b2tCcU5ONFBsMkppWm5BMmtteFVnRmFXS1JiN2ZiY25VR1JtVlBIb3NScGVKalFONkg3R0g3bG44alpjUkotcFpyMWczdVl4ZjhOWnRfM3A0S010TFlDT1lERG1Ma2dsUFJaaWVFOS1FZEQ0UHNoT3hZX21OWDRLYWlZYloyelNEcnZFQmsxVFI3OWJhOS04VXU0ODdkbGk4dVE?oc=5",
-      "source_name": "Bloomberg Law News",
-      "date": "Fri, 18 Dec 2026 14:28:00 GMT"
-    },
-    {
-      "title": "Overcoming Barriers to Biosimilar Adoption in Employer Health Plans",
-      "summary": "The article discusses ongoing challenges in getting biosimilar drugs to patients, which directly impacts self-funded employer health plans seeking lower-cost alternatives to expensive biologics. Widespread adoption remains critical for reducing specialty drug spend and managing overall pharmacy benefit costs.",
-      "source_line": "Source: RealClearHealth; Fri, 18 Dec 2026 16:43:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkU1MWlrMTZWd2NBR19XdzMtZXhjeTRtMllYTjRpa284bFZEYzJocUh3NldqeWp2b3FENFZMNzJWN2wxMDNPaHFDSlhSbTNvT1dYWmVZZ2JOaVFvS2FtcmozUzZwZG1kWkpLQmtHY0h1OTJlVWtZTzdtSGUtY1VEdENlNXNScmxlSlNMZkZNSi1XYXdHY3M4NTJGaGo2TWRKajNpVVc1OVNmVDEtR296V0hEN3BNaE1hYUJqVzFxWW8?oc=5",
-      "source_name": "RealClearHealth",
-      "date": "Fri, 18 Dec 2026 16:43:31 GMT"
-    },
-    {
-      "title": "Hospitals Seek Appeals Court Intervention to Halt 340B Manufacturer Rebate Models",
-      "summary": "The American Hospital Association and member hospitals are pursuing legal action in an appeals court to block pharmaceutical manufacturers from implementing restricted 340B contract pharmacy rebate models. This ongoing battle significantly impacts drug distribution channels and pricing dynamics within the pharmaceutical supply chain that affect self-funded plan ecosystems.",
-      "source_line": "Source: American Hospital Association; Fri, 18 Dec 2026 18:24:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNExpVTMxMlVZTndiblBtb1JYeGtmRlRXOUcySTNER2hFaUFSTVMzbHJaS3B0c0lXLWFFel9HMmFxZDlFM0lSb2xuZjZIWERWU2I1QkcxTHkyZWtyQXVTbG5DbEJlZXEtaVB6Q2VBY09fYTgxNDhfSjdNMmg0SHhBVWxKa1QwMTk1eDJqREdZVEY3Um1tQUxqb0tTNF9wQWpLMFJGWUdnd3BwZFJMNWNjQ0dDTQ?oc=5",
-      "source_name": "American Hospital Association",
-      "date": "Fri, 18 Dec 2026 18:24:24 GMT"
+      "title": "Philadelphia’s Opioid RICO Lawsuit Against PBMs Dismissed as Untimely",
+      "summary": "A federal court dismissed Philadelphia's Racketeer Influenced and Corrupt Organizations (RICO) lawsuit against major pharmacy benefit managers over opioid epidemic costs, ruling the claims were filed past the statute of limitations. While this specific municipal litigation was axed on procedural grounds, PBMs continue to face significant legal and liability scrutiny regarding drug distribution and benefit management practices. The ruling removes immediate liability exposure in this case, but underscores the ongoing legal challenges facing the PBM industry.",
+      "source_line": "Source: Law360; Sat, 19 Dec 2026 03:37:37 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjVKNTBJSXFuRENLbGl0T3dKemxLbXd6VlNCTEhTaWZ1SzlfcTZYSlpfU3ZSTUFXa3N1UEkyZmVWN3FGZ0Z5YUJQWUo4Z25UTFdKSWRTa1ZfN2h6blhTdkJKT2NLQ1F1MFJSd0pMRncxZTRxZXZidDFDemlwVFpLOTA5X0ZMTzF5MTFxRmFNaDc5VW5WbEtUdWNaRkN4QV84eGU4ZEl3dWNvQVBZcVHSAVZBVV95cUxOSXViV0NVRS1wR1JRMi1wUVMyckZhbHZvMm84WDhNMW5tV256cC1FblQxb2JmMXA2eUZmeW1IdWNBZWtDOUpmelRfb1B3amwyVmRIa2hWZw?oc=5",
+      "source_name": "Law360",
+      "date": "Sat, 19 Dec 2026 03:37:37 GMT"
     }
   ]
 }
