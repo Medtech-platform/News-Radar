@@ -1,0 +1,32 @@
+{
+  "date": "December 25, 2026",
+  "date_short": "2026-12-25",
+  "total": 3,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-25.xlsx",
+  "articles": [
+    {
+      "title": "JPMorgan Employees Appeal Dismissal of ERISA Prescription Drug Cost Lawsuit",
+      "summary": "Workers are appealing the dismissal of their lawsuit accusing JPMorgan Chase of mismanagement regarding health plan prescription drug costs under ERISA. This case highlights growing employee legal scrutiny over employer-sponsored health plan administration and PBM-related pricing. The outcome could set precedents for employer fiduciary duties in managing pharmacy benefit expenses.",
+      "source_line": "Source: Law360; Thu, 24 Dec 2026 02:14:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0Yxd1NpREp4LUhjNmVEUzlabDFOeVBoakJOY0dyaEpKbVY3ZGJZWTZGRFJkLVFmS25seXZhVVg5MjFTdXBFTWlwczZjeTRkYTJWTXZIV1VGYm5MZ3l5NHRRQlJNdmRRamtkQmJRZFpTZXJlNWg3Zk15ZGpNV21IQ2h5blNqUDRDZVBmUXRMVVVJS2ZMZ2fSAVZBVV95cUxPSUlRaU5YdFluZVlLaUpnMmF3V1FsWXpjVlk5T0ZXalFnMTdlbUZlVWt2bnp2cnlsbEtyZV91LVFqRm9BazhuUDBjZ2NWRVlKT2xzVGJoZw?oc=5",
+      "source_name": "Law360",
+      "date": "Thu, 24 Dec 2026 02:14:52 GMT"
+    },
+    {
+      "title": "New Jersey Drug Pricing Report Highlights Complex PBM Payment Practices",
+      "summary": "New Jersey's inaugural prescription drug pricing report reveals that complex payment practices and opaque pricing models are driving up overall healthcare costs. This finding underscores the growing state-level regulatory scrutiny facing PBMs, which directly impacts self-funded employers seeking greater transparency and cost control. The report adds momentum to state-level reform efforts targeting PBM spread pricing and rebate structures.",
+      "source_line": "Source: WRNJ Radio; Thu, 24 Dec 2026 09:53:02 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHVZenk2ZHdQVzJMbGV1b2c1ZnN4SmFmekhuUldaWmxkc1c5NWxiZXhJem5tSEpPVzFWMFQ4Z2cwSnZuc0M0OWlRbzRhYWNkQndidWQ3cGxxMUgzeUhBSng2TWc0R2VLQ183R05tcWIxUGF1UnlOY3pTVllGQlNKOTRFOWRqRWNNRHBESDZGbnNnbTlmMVY1bXAwdWxpQ2VCOUhzOG5hd0lmYkJQc21jdXlrR3ItcU9OV1oxM3ZFdWlFajBPaG93?oc=5",
+      "source_name": "WRNJ Radio",
+      "date": "Thu, 24 Dec 2026 09:53:02 GMT"
+    },
+    {
+      "title": "Missouri Compounding Pharmacy Fined by Iowa Over Weight-Loss Drugs",
+      "summary": "A Missouri compounding pharmacy facing federal FDA warnings for sanitation issues has now been fined by Iowa regulators regarding compounded weight-loss medications. This highlights ongoing regulatory and safety concerns surrounding compounded GLP-1 alternatives, which are a major cost and risk management consideration for self-funded employers.",
+      "source_line": "Source: KCUR; Thu, 24 Dec 2026 10:01:44 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0VyR1JUSk9Rb0N4eGRRT1VVamZkVFdTVDBxOUpYamxRQVZjdW84TTVXVEUwREJIdkVEUllEZ0REMXBWVWFlUlZfV0pYVUpIQmNoMkdGVDlldE5nUUI0Q0F2TGh4Tm4wT0I0cFYtbjJqT0pPaU1FaG5jUnY0aWlBYUV4MGkxd2xmdTM0dVYycmNDVDRlanRiQndhNjk0c0lHc1dRaXhSWlV4TVluM2pKekt1blZuYkRhdW1CUFpjQjdvazR3TVR6T2EyWUw3di1ON05J?oc=5",
+      "source_name": "KCUR",
+      "date": "Thu, 24 Dec 2026 10:01:44 GMT"
+    }
+  ]
+}
