@@ -1,0 +1,32 @@
+{
+  "date": "December 27, 2026",
+  "date_short": "2026-12-27",
+  "total": 3,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-27.xlsx",
+  "articles": [
+    {
+      "title": "Texas AG Opinion Restricts Employer Plan Copay Maximizer Mandates",
+      "summary": "A new Texas Attorney General opinion concludes that health plans and PBMs cannot force members to enroll in copay maximizer programs. This ruling impacts plan design and cost-management strategies for self-funded employers operating in Texas who rely on copay accumulator and maximizer tools to offset specialty drug costs.",
+      "source_line": "Source: The Texas Dispatch; Sat, 26 Dec 2026 13:06:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXZwMWRRQTNaSFB4dWdhSXM4WHJ3ZDF4YVFfSFg1c0xXRWo1bHBkUDRFckpUY2N2aEJjRWhKbGdzMXFFZ0hNaVpDdW5INWFiQ2pPVkRsX1lZdEdwN2k0S2kzN0ZVbXdac2ZyVlNWTWo4aWR0UUgtQ0NUMFkxQ1duQkF0eXc1bEZFNnlicjdCUjhJazN6WW5vTmFBWm45MmxiUzYyeFhkLXFiUQ?oc=5",
+      "source_name": "The Texas Dispatch",
+      "date": "Sat, 26 Dec 2026 13:06:45 GMT"
+    },
+    {
+      "title": "PBMs Utilize Business Coalitions to Lobby Against State Legislative Reform",
+      "summary": "Pharmacy benefit managers are increasingly leveraging state and local chambers of commerce to push back against legislative efforts aimed at increasing PBM transparency and regulation. This lobbying strategy impacts self-funded employers by potentially stalling state-level reforms designed to curb PBM pricing practices. The activity highlights the ongoing political friction surrounding PBM business models and employer healthcare costs.",
+      "source_line": "Source: 10TV; Sat, 26 Dec 2026 21:01:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNajNGXzRpTHFXaXQ5TVFUbDNHXzlTaUNTamc0VVBWWmhqMmo5OHFWSEN5dE0tQlozMGxiWV9XclpERUZqbXE0RV9qZmo5QTAxSU1EVl9qWEMtWFNLU19IQmpfenNKOEhIWm1BTUgzcF9hSW1hVlBhd1dNWXFUc3VuSWNyekFhME5RMjRhMWZtRU9lYnp3SWx6RC1mR2xsdVdreXpIdlJ6VHZGaFp5bTVLcXlsZ2JaLXR0M2dMRkxNM0ltRFZ4WUwzaTY1aDNhT3ZlZlBjRFI5Zw?oc=5",
+      "source_name": "10TV",
+      "date": "Sat, 26 Dec 2026 21:01:00 GMT"
+    },
+    {
+      "title": "Rising Medical and Drug Costs Continue to Impact Commercial Health Plans",
+      "summary": "A recent report highlights that employees with job-based health insurance are facing mounting pressure from escalating healthcare costs. This trend reinforces the growing urgency for self-funded employers to adopt proactive cost management and tighter benefit strategies. PBMs must help plan sponsors navigate these broader cost pressures to protect plan sustainability.",
+      "source_line": "Source: PhillyVoice; Sat, 26 Dec 2026 10:01:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHpUbjFFanlWR2VLdDU2TWxhWUVUWUpnZHcweU1XVTRRYW92X2VrOXNYS2N3MTZXb21DVG9BclhlVXZrNUcwNVRaZko0SE9MVk05NDdtTUFMVzZoUm5yRFdQUXJtUFd4TXRtNm5yTHFoRU1QX0FlUlNVbEJYdWludHBB?oc=5",
+      "source_name": "PhillyVoice",
+      "date": "Sat, 26 Dec 2026 10:01:00 GMT"
+    }
+  ]
+}
