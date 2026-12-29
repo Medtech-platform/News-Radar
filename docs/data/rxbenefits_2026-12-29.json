@@ -1,0 +1,40 @@
+{
+  "date": "December 29, 2026",
+  "date_short": "2026-12-29",
+  "total": 4,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2026-12-29.xlsx",
+  "articles": [
+    {
+      "title": "AMA and Hospitals Appeal to Halt 340B Manufacturer Rebate Models",
+      "summary": "Medical associations and hospital groups are seeking appeals court intervention to block pharmaceutical manufacturers from implementing 340B rebate models. The ongoing legal battle impacts drug pricing dynamics and the broader 340B ecosystem, which indirectly affects commercial health plan costs and pharmacy benefit structures.",
+      "source_line": "Source: BenefitsPRO; Mon, 28 Dec 2026 14:37:02 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFNiMEJRX284bHBJeUJnTlVkYURLWGIxQ1h6SE94cUpzQ2Y1YWZQbWpoQko1UklTZHROSS1RQzRNTUREZzNuVUdsS25TZVdQOWNBckVTUnhCei1rejk0OFN1bFdUbTRZN3hFcmpjNFFaajNCUlZUWGZ1ZURnSC1rVHVpT3Y2UzJJaTZVaWo2NTJlY1BDeTFrVXVwMjRkNDZka3R1c1FUR3pJQ2s?oc=5",
+      "source_name": "BenefitsPRO",
+      "date": "Mon, 28 Dec 2026 14:37:02 GMT"
+    },
+    {
+      "title": "Multidisciplinary Care Strategies Aim to Drive Biosimilar Denosumab Adoption",
+      "summary": "Clinical studies suggest that coordinated multidisciplinary care models can help overcome barriers to biosimilar denosumab utilization. For self-funded employers and PBMs, increasing uptake of biosimilar specialty drugs represents a critical lever to reduce specialty pharmacy spend and manage overall health plan costs.",
+      "source_line": "Source: Center for Biosimilars; Mon, 28 Dec 2026 20:22:44 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjJ5WXltYkg1Ykh0ZUJsTWVYQlBHZjRIa3VMR3lTTzJnVEMyMXBMUjNuTFBINEQzU05aQ1FvanROVjR2SlVuWS1DeUNlTHBfdS1vaDk5TXFqXzVvQ2prY0tpVVEwdk9OdS1GMkJYLWRPLVZtRTBGSEFQQ29jWmFxRDVzYWhpcTFReTlUS0Jwbnp0YXhUUlc2UllVR0VRNHVMeEhQOVIwM1haeFhCYkE?oc=5",
+      "source_name": "Center for Biosimilars",
+      "date": "Mon, 28 Dec 2026 20:22:44 GMT"
+    },
+    {
+      "title": "Texas AG Opines That Health Plans Cannot Mandate Copay Maximizer Programs",
+      "summary": "The Texas Attorney General issued an opinion indicating that health plans likely cannot force specialty drug patients into copay maximizer programs, potentially disrupting common employer cost-containment strategies. This decision signals growing state-level legal scrutiny over PBM and health plan tools designed to capture manufacturer copay assistance. Self-funded employers offering plans in Texas may need to reevaluate their specialty drug benefit designs and exposure to rising out-of-pocket costs.",
+      "source_line": "Source: Medical Daily; Mon, 28 Dec 2026 15:45:16 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzdHV3b3I4WklLbXdBbkQ3VldjUldUX0JXZE9VbE5fSHRwMEpnOGpYdnNiVWxyenJXVWxOQXQ0ZEtiU0NqMmhrQ2ppNkxla0plaG1ydGlnTTl4dWpjZ2F3QnFJaUdrd0JIUkJFZWUyR3RQM1Z2aEVhOHNsaDhwb1U?oc=5",
+      "source_name": "Medical Daily",
+      "date": "Mon, 28 Dec 2026 15:45:16 GMT"
+    },
+    {
+      "title": "Ohio Pharmacy Legislation Faces Major Pushback From PBM Industry",
+      "summary": "A newly proposed pharmacy bill in Ohio is drawing heavy resistance from pharmacy benefit managers (PBMs) as lawmakers attempt to tighten regulations on pricing practices. This legislative battle highlights ongoing state-level efforts to reform PBM operations, which directly impacts compliance and cost management strategies for self-funded employers operating in the region.",
+      "source_line": "Source: Hoodline; Mon, 28 Dec 2026 23:37:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdm4tbHYzQWZSVWJiTE5vaHQzX3otcnBKQ3pZbVIteldTQVpQMlNXTkt5MHMxY0tSTGR4aENpb3ktN2FNeTZfc2RJUVh4ZlZUV1ZVYndpeEZwVGdHUUc5b05hU0l1Z1o5eTlkcWFFTUNYZzdOdEJucTU5QUZsZ2lhcmczeFNIX3A0RjUwSVpmT2dBQ21pU0hpSDlGU3BWaTZRSnppT2pGQWE?oc=5",
+      "source_name": "Hoodline",
+      "date": "Mon, 28 Dec 2026 23:37:30 GMT"
+    }
+  ]
+}
