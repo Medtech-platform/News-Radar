@@ -1,0 +1,16 @@
+{
+  "date": "January 02, 2027",
+  "date_short": "2027-01-02",
+  "total": 1,
+  "excel_url": "https://medtech-platform.github.io/News-Radar/data/rxbenefits_intel_hub_report_2027-01-02.xlsx",
+  "articles": [
+    {
+      "title": "Instant Prior Authorization Tools Fail to Accelerate Patient Care Delivery",
+      "summary": "Despite the rollout of instant electronic prior authorization checks in doctors' offices, current data shows no evidence that patients are receiving their prescribed care any faster. This friction impacts self-funded employer plans by highlighting persistent administrative bottlenecks in specialty drug and medical benefit management. PBMs and plan sponsors must look beyond automation to ensure prior authorization reforms actually improve speed-to-therapy and reduce member disruption.",
+      "source_line": "Source: InsuranceNewsNet; Fri, 01 Jan 2027 13:09:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR3BZSE9FYk5kWC1Zb182WXBVWTZIbXBLdnEwNl9ucWY2UERjVUlFVVhDOWoxazBhZ0djSXNDbkxqcjRJTjB6dU5TUlQyZldkMlZGQm9BSllYZWRDbGpCNkw0dVlWbmlQVlRrQmVwdG5ieEdJZDBPZVFFLS11YnN3R3pJeWUtaDNVWmNFZVJCY21DT0k5UEx5OExqb0FnVkZhTkpIaFRHX1VaeVI0NmRRdUtIYlVlZEIwMm9IZDI0YnBfM1FfRU91b1RGWHpOMFpjYTUxYlpQaw?oc=5",
+      "source_name": "InsuranceNewsNet",
+      "date": "Fri, 01 Jan 2027 13:09:51 GMT"
+    }
+  ]
+}
